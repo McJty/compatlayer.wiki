@@ -19,6 +19,9 @@ In addition to that you also have to do the following to make sure your mod runs
 
 If you had to change the case of some of the above things and you need your 1.10.2 mod to be compatible with old worlds you have to add a FMLMissingMappingsEvent to your code like this:
 
+> @Mod.EventHandler
+>    public void onMissingMapping(FMLMissingMappingsEvent event) {`
+>         logger.info("Repairing missing mappings");` 
 `@Mod.EventHandler`
 
 `    public void onMissingMapping(FMLMissingMappingsEvent event) {`
