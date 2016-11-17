@@ -28,4 +28,6 @@ If you had to change the case of some of the above things and you need your 1.10
 
 **Curse Download**: [Curse CompatLayer](https://minecraft.curseforge.com/projects/compatlayer)
 
-**Maven**: todo
+**Maven for 1.10**: [Maven for 1.10.2](http://jenkins.k-4u.nl/view/McJty/job/Compatlayer%201.10/)
+
+**Maven for 1.11**: [Maven for 1.11](http://jenkins.k-4u.nl/view/McJty/job/Compatlayer%201.11/)
