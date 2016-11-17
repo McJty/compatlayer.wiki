@@ -25,4 +25,5 @@ If you had to change the case of some of the above things and you need your 1.10
 
 
 **Curse Download**: [Curse CompatLayer](https://minecraft.curseforge.com/projects/compatlayer)
+
 **Maven**: todo
