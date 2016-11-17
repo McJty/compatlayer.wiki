@@ -19,32 +19,4 @@ In addition to that you also have to do the following to make sure your mod runs
 
 If you had to change the case of some of the above things and you need your 1.10.2 mod to be compatible with old worlds you have to add a FMLMissingMappingsEvent to your code like this:
 
-> @Mod.EventHandler
->    public void onMissingMapping(FMLMissingMappingsEvent event) {`
->         logger.info("Repairing missing mappings");` 
-`@Mod.EventHandler`
-
-`    public void onMissingMapping(FMLMissingMappingsEvent event) {`
-
-`        logger.info("Repairing missing mappings");`
-        `for (FMLMissingMappingsEvent.MissingMapping mapping : event.get()) {`
-            `String resourcePath = mapping.resourceLocation.getResourcePath().toLowerCase();`
-            `if (mapping.type == GameRegistry.Type.BLOCK) {`
-                `if (ModBlocks.GEAR_SWAPPER_GLASS.equals(resourcePath)) {`
-                    `mapping.remap(ModBlocks.glassGearSwapperBlock);`
-                `} else if (ModBlocks.GEAR_SWAPPER_WOOD.equals(resourcePath)) {`
-                    `...`
-                `}`
-            `} else if (mapping.type == GameRegistry.Type.ITEM) {`
-                `if ("emptyitem".equals(resourcePath)) {`
-                    `mapping.remap(ModItems.forceEmptyItem);`
-                `} else if (ModBlocks.GEAR_SWAPPER_GLASS.equals(resourcePath)) {`
-                    `mapping.remap(Item.getItemFromBlock(ModBlocks.glassGearSwapperBlock));`
-                `} else if (ModBlocks.GEAR_SWAPPER_IRON.equals(resourcePath)) {`
-                    `...`
-                `}`
-            `}`
-        `}`
-
-    `}`
-
+![](http://i.imgur.com/Z6HT6Me.png)
