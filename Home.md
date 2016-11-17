@@ -13,6 +13,8 @@ How does it work? Basically CompatLayer is nothing more then a set of classes an
 
 In addition to that you also have to do the following to make sure your mod runs on 1.10.2 and 1.11:
 
+* Replace TileEntity.worldObj with getWorld() which works on 1.10.2 and 1.11
+* Replace EntityPlayer.worldObj with getEntityWorld()
 * Make sure your modid is lowercase
 * Make sure *all* your resource files (lang files, json files, texture files, ...) are lowercase!
 * Make sure all your registry names for blocks and items are lowercase.
