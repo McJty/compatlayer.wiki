@@ -19,6 +19,7 @@ In addition to that you also have to do the following to make sure your mod runs
 * Make sure *all* your resource files (lang files, json files, texture files, ...) are lowercase!
 * Make sure all your registry names for blocks and items are lowercase.
 * Make sure your mod runs on older versions of MC by adding this to your @Mod() line: acceptedMinecraftVersions = "[1.9,1.12)"
+* Add a pack.mcmeta with pack format set to 2 so that en_US.lang works too on 1.11
 
 
 If you had to change the case of some of the above things and you need your 1.10.2 mod to be compatible with old worlds you have to add a FMLMissingMappingsEvent to your code like this:
