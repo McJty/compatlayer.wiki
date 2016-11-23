@@ -16,7 +16,8 @@ In addition to that you also have to do the following to make sure your mod runs
 * Replace TileEntity.worldObj with getWorld() which works on 1.10.2 and 1.11
 * Replace EntityPlayer.worldObj with getEntityWorld()
 * Make sure your modid is lowercase
-* Make sure *all* your resource files (lang files, json files, texture files, ...) are lowercase!
+* Make sure *all* your resource files (json files, texture files, ...) are lowercase!
+* Keep the lang files same case as before (en_US.lang)
 * Make sure all your registry names for blocks and items are lowercase.
 * Make sure your mod runs on older versions of MC by adding this to your @Mod() line: acceptedMinecraftVersions = "[1.9,1.12)"
 * Add a pack.mcmeta with pack format set to 2 so that en_US.lang works too on 1.11
