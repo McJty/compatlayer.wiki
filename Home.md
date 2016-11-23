@@ -32,3 +32,8 @@ If you had to change the case of some of the above things and you need your 1.10
 **Maven for 1.10**: [Maven for 1.10.2](http://jenkins.k-4u.nl/view/McJty/job/Compatlayer%201.10/)
 
 **Maven for 1.11**: [Maven for 1.11](http://jenkins.k-4u.nl/view/McJty/job/Compatlayer%201.11/)
+
+To get it from maven add this to your build.gradle:
+
+![](http://i.imgur.com/WFl1IP9.png)
+
